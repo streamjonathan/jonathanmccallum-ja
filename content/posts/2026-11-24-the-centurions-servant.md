@@ -1,5 +1,5 @@
 ---
-title: "百人隊長のしもべ：ただ一言おっしゃってください"
+title: "百人隊長のしもべ：ただ一言おっしゃってください — Matthew 8:5-13"
 date: 2026-11-24
 slug: the-centurions-servant
 draft: false
@@ -7,14 +7,14 @@ pillar: 2
 article_number: 48
 passage: "Matthew 8:5-13"
 shareImage: /images/jesus-teachings/article-48-the-centurions-servant.jpg
-description: "イエスの家に足を踏み入れたことのないローマの兵士が、イスラエルでだれも持たなかったほどの大きな信仰を持っていました。"
+description: "百人隊長のしもべは、イエスがただ一言おっしゃったときにいやされました。マタイ 8:5-13 とルカ 7:1-10 — カファルナウムで、イエスが大きな信仰について言われたことです。"
 ---
 
 <img src="/images/jesus-teachings/article-48-the-centurions-servant.jpg" alt="カファルナウムの百人隊長がイエスにしもべのいやしを願う、ヨハネス・アイケンス作" loading="lazy">
 
 *カファルナウムの百人隊長がイエスにしもべのいやしを願う、ヨハネス・アイケンス（17世紀）、パブリックドメイン。*
 
-愛する人のために助けを求める気持ちは、みんな知っています。日本で読んでくださっているみなさん、こんにちは。
+愛する人のために助けを求める気持ちは、みんな知っています。日本で読んでくださっているみなさん、こんにちは。これは、カファルナウムでイエスが百人隊長のしもべをいやした話です。
 
 イエスがカファルナウムに入ると、百人隊長が来て助けを求めました。「主よ、わたしのしもべが家で中風で横たわり、ひどく苦しんでいます。」
 
@@ -26,6 +26,16 @@ description: "イエスの家に足を踏み入れたことのないローマの
 
 それからイエスは、百人隊長に言いました。「行きなさい。あなたの信じたとおりになりますように。」すると、そのしもべはそのときにいやされました。
 
+この話はマタイ 8:5-13 とルカ 7:1-10 に書かれています。
+
 百人隊長は、権威について何を理解していたのでしょう。なぜ、イエスは驚いたのでしょう。「ただ一言おっしゃってください」とは、あなたの人生ではどんなことでしょう。
 
 もし日本で、あるいは世界中のどこかで日本語でこれを読んでいるなら、ジョナサンにちょっと声をかけてみませんか。
+
+続きを読む：
+
+- [カナン人の女：犬も主人の食卓から落ちるパンくずを食べます](https://jonathanmccallum-ja.pages.dev/2026/11/24/the-canaanite-woman/)
+- [しもべの王 — 弟子たちの足を洗った方](https://jonathanmccallum-ja.pages.dev/2026/11/24/the-servant-king/)
+- [ゆるさない家来：多くゆるされたのに、少しもゆるさない](https://jonathanmccallum-ja.pages.dev/2026/11/24/the-unforgiving-servant/)
+- [屋根から降ろされた中風の人：彼らは降ろした](https://jonathanmccallum-ja.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
+- [いやされた重い皮膚病の人：わたしはそう願う](https://jonathanmccallum-ja.pages.dev/2026/11/24/the-leper-healed/)
