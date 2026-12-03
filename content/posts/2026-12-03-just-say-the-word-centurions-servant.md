@@ -6,8 +6,6 @@ draft: false
 description: "イエスは言いました。「行け、あなたの信じたとおりになるように。」百人隊長のしもべと、イエスが大きな信仰について言われたことについての短い話。"
 ---
 
-## This is a translation — it will probably not be accurate.
-
 Read this in English: [Just Say the Word](https://jonathanmccallum.com/2026/12/03/just-say-the-word-centurions-servant/)
 
 大切な人のために助けを求める気持ちは、みんな知っています。
@@ -30,8 +28,8 @@ Read this in English: [Just Say the Word](https://jonathanmccallum.com/2026/12/0
 
 続きを読む：
 
-- [The Centurion's Servant: Just Say the Word — Matthew 8:5-13](https://jonathanmccallum.com/2026/11/24/the-centurions-servant/)
-- [The Canaanite Woman](https://jonathanmccallum.com/2026/11/24/the-canaanite-woman/)
-- [The Servant King](https://jonathanmccallum.com/2026/11/24/the-servant-king/)
-- [The Unforgiving Servant](https://jonathanmccallum.com/2026/11/24/the-unforgiving-servant/)
-- [The Paralysed Man Through the Roof](https://jonathanmccallum.com/2026/11/24/the-paralysed-man-through-the-roof/)
+- [百人隊長のしもべ：ただ一言おっしゃってください — Matthew 8:5-13](https://jonathanmccallum-ja.pages.dev/2026/11/24/the-centurions-servant/)
+- [カナン人の女：犬も主人の食卓から落ちるパンくずを食べます](https://jonathanmccallum-ja.pages.dev/2026/11/24/the-canaanite-woman/)
+- [しもべの王 — 弟子たちの足を洗った方](https://jonathanmccallum-ja.pages.dev/2026/11/24/the-servant-king/)
+- [ゆるさない家来：多くゆるされたのに、少しもゆるさない](https://jonathanmccallum-ja.pages.dev/2026/11/24/the-unforgiving-servant/)
+- [屋根から降ろされた中風の人：彼らは降ろした](https://jonathanmccallum-ja.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
