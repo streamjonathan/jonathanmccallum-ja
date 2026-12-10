@@ -23,10 +23,12 @@ eleventyExcludeFromCollections: true
 <section class="featured" data-fade aria-labelledby="featured-heading">
   <h2 id="featured-heading">最新の文章</h2>
   <ul class="featured-row" data-auto-carousel>
+  {% set shown = 0 %}
   {% for post in collections.publishedPosts | reverse %}
-    {% if loop.index <= 10 %}
+    {% if post.data.shareImage and shown < 10 %}
+    {% set shown = shown + 1 %}
     <li class="featured-card">
-      {% if post.data.shareImage %}<img class="featured-image" src="{{ post.data.shareImage }}" alt="" loading="lazy">{% else %}<div class="featured-image featured-image--empty" aria-hidden="true"></div>{% endif %}
+      <img class="featured-image" src="{{ post.data.shareImage }}" alt="" loading="lazy">
       <a href="{{ post.url }}">{{ post.data.title }}</a>
       <span class="meta">{{ post.date | readableDate }}</span>
       <p class="excerpt">{{ post.templateContent | excerpt(140) }}</p>
