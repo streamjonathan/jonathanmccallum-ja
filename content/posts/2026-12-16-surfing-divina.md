@@ -14,6 +14,10 @@ audio: /audio/surfing-divina-ja.mp3
 
 <audio controls preload="none" src="/audio/surfing-divina-ja.mp3"></audio>
 
+<p class="no-dropcap">短い音声です。日本語の間違いを直してください。</p>
+
+<audio controls preload="none" src="/audio/surfing-divina-ja-mini.mp3"></audio>
+
 <img src="/images/surfing-divina-monet-seascape.jpg" alt="海の風景、クロード・モネの絵画" loading="lazy">
 
 *海の風景、クロード・モネ、パブリックドメイン。*
